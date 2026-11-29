@@ -1,0 +1,352 @@
+{
+  "hotel": "Al Yarmouk International Hotel",
+  "language": "Language",
+  "book": "BOOK NOW",
+  "bookShort": "BOOK",
+  "menu": "Menu",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "navigation": "Main navigation",
+  "placeholder": "This page is being prepared.",
+  "notFound": "Page not found.",
+  "hotels": {
+    "title": "Our Hotels",
+    "actions": {
+      "home": "Explore Hotel",
+      "about": "Discover Hotel",
+      "accommodation": "Explore Rooms",
+      "dining": "Explore Dining",
+      "pools": "Explore Pools",
+      "spaFitness": "Explore Wellness",
+      "weddings": "Explore Weddings",
+      "meetings": "Explore Venues",
+      "clubGardens": "Explore Club & Gardens",
+      "membership": "Explore Membership",
+      "tours": "Explore Virtual Tours",
+      "gallery": "Explore Gallery",
+      "contact": "Contact Hotel"
+    },
+    "preparing": "Coming soon",
+    "unavailable": "This page is not available for the selected hotel.",
+    "fallback": "Visit the hotel website",
+    "names": {
+      "yarmouk": "Al Yarmouk International Hotel",
+      "baz": "Baz Hotel",
+      "qasrAlArab": "Qasr Al Arab Hotel"
+    }
+  },
+  "virtualExperience": {
+    "eyebrow": "A CLOSER LOOK",
+    "heading": "Experience Before You Arrive",
+    "description": "Step inside Al Yarmouk International Hotel and discover its distinctive spaces through an immersive 360° virtual experience. Explore the hotel at your own pace, wherever you are.",
+    "cta": "EXPLORE IN 360°",
+    "imageAlt": "The lobby and reception of Al Yarmouk International Hotel",
+    "pending": "Virtual tours coming soon"
+  },
+  "aboutHotel": {
+    "eyebrow": "WELCOME TO AL YARMOUK",
+    "heading": "An Address of Distinction in Baghdad",
+    "paragraphs": [
+      "In Baghdad’s thriving business district, Al Yarmouk International Hotel pairs the warmth of Iraqi hospitality with the quiet sophistication of contemporary five-star accommodation.",
+      "The hotel’s 127 rooms and suites are complemented by international dining, leisure and wellness facilities, an indoor semi-Olympic pool and an outdoor Olympic pool.",
+      "Elegant spaces set the scene for business meetings and celebrations of up to 1,500 guests. Discover Baghdad through thoughtful hospitality, comfort and understated luxury."
+    ],
+    "cta": "DISCOVER MORE",
+    "imageAlt": "Al Yarmouk International Hotel",
+    "imagePending": "Hotel photograph coming soon"
+  },
+  "weddingPage": {
+    "galleryPending": "Wedding photographs are coming soon.",
+    "hero": {
+      "eyebrow": "CELEBRATE AT AL YARMOUK",
+      "heading": "Weddings & Celebrations"
+    },
+    "introduction": {
+      "heading": "A Celebration to Remember",
+      "paragraphs": [
+        "Every extraordinary celebration begins with an exceptional setting. At Al Yarmouk International Hotel, elegant venues and refined hospitality create a beautiful backdrop for your most cherished moments.",
+        "From intimate wedding celebrations to grand receptions, our event spaces offer a distinctive setting where every detail reflects the significance of your occasion.",
+        "Celebrate your love story in an atmosphere of elegance, warmth and timeless sophistication."
+      ]
+    },
+    "gallery": "Photos of Al Yarmouk event venues",
+    "form": {
+      "heading": "Plan Your Wedding",
+      "description": "Share your vision with us and let our team assist you in planning your special celebration.",
+      "contact": "Hotel contact details",
+      "fields": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "phone": "Phone Number",
+        "email": "Email Address (optional)",
+        "date": "Preferred Event Date",
+        "eventType": "Event Type",
+        "other": "Specify the Event Type",
+        "guests": "Estimated Number of Guests",
+        "details": "Additional Details (optional)"
+      },
+      "selectEvent": "Select an event type",
+      "types": {
+        "wedding": "Wedding",
+        "engagement": "Engagement",
+        "private": "Private Celebration",
+        "other": "Other"
+      },
+      "errors": {
+        "required": "Please complete this field.",
+        "phone": "Enter a valid phone number with 7 to 15 digits.",
+        "email": "Enter a valid email address.",
+        "date": "Choose today or a future date.",
+        "guests": "Enter a positive whole number of guests.",
+        "eventType": "Choose one of the listed event types."
+      },
+      "submit": "Send Wedding Inquiry",
+      "subject": "Wedding & Events Inquiry",
+      "delivery": "This button opens a draft in your email app. Review it there and send it to the hotel.",
+      "confirmation": "The hotel team will contact you to confirm details and availability. A reservation is final only after the hotel confirms it.",
+      "draftReady": "Your email draft is ready. Send it from your email app. If the app did not open, use the hotel contact details above."
+    }
+  },
+  "meetingPage": {
+    "hero": {
+      "eyebrow": "DISTINGUISHED BUSINESS GATHERINGS",
+      "heading": "Meetings & Conferences"
+    },
+    "introduction": {
+      "heading": "Exceptional Spaces for Meaningful Gatherings",
+      "paragraphs": [
+        "At Al Yarmouk International Hotel, distinguished venues and refined hospitality provide an exceptional setting for corporate meetings, international conferences, seminars and professional gatherings.",
+        "From private boardroom discussions to large-scale conferences, our versatile venues accommodate gatherings ranging from 15 to 1,500 attendees, offering an elegant environment for business, collaboration and meaningful connections in Baghdad."
+      ]
+    },
+    "gallery": "Photos of Al Yarmouk meeting and conference venues",
+    "galleryPending": "Photographs of the meeting venues are coming soon.",
+    "venues": {
+      "heading": "Meeting Venues",
+      "capacity": "Capacity",
+      "attendees": "{count} attendees",
+      "layout": "Layout",
+      "uShape": "U-Shape"
+    },
+    "form": {
+      "heading": "Plan Your Next Event",
+      "description": "Tell us about your event so our team can help you find a suitable venue and setup.",
+      "fields": {
+        "fullName": "Full Name",
+        "company": "Company / Organization (optional)",
+        "jobTitle": "Job Title (optional)",
+        "phone": "Phone Number",
+        "email": "Email Address",
+        "eventType": "Event Type",
+        "other": "Specify the Event Type",
+        "date": "Preferred Date",
+        "guests": "Number of Attendees",
+        "venue": "Preferred Venue (optional)",
+        "details": "Additional Requirements (optional)"
+      },
+      "types": {
+        "corporate": "Corporate Meeting",
+        "conference": "Conference",
+        "seminar": "Seminar",
+        "workshop": "Workshop",
+        "training": "Training Session",
+        "business": "Business Event",
+        "other": "Other"
+      },
+      "venues": {
+        "dijla": "Dijla Boardroom",
+        "furat": "Furat Boardroom",
+        "help": "Help Me Choose"
+      },
+      "selectEvent": "Select an event type",
+      "selectVenue": "Select a preferred venue",
+      "submit": "Request a Proposal",
+      "subject": "Meeting & Conference Proposal Request",
+      "confirmation": "The hotel team will contact you to confirm the details and availability. A reservation is final only after the hotel confirms it.",
+      "contact": "Hotel contact details",
+      "delivery": "This button opens a draft in your email app. Review it there and send it to the hotel.",
+      "draftReady": "Your email draft is ready. Send it from your email app. If the app did not open, use the hotel contact details above.",
+      "errors": {
+        "required": "Please complete this field.",
+        "phone": "Enter a valid phone number with 7 to 15 digits.",
+        "email": "Enter a valid email address.",
+        "date": "Choose today or a future date.",
+        "guests": "Enter a positive whole number of guests.",
+        "eventType": "Choose one of the listed event types.",
+        "venue": "Choose one of the listed venues."
+      }
+    }
+  },
+  "footer": {
+    "contact": "Hotel contact details",
+    "social": "Social media",
+    "socialUnavailable": "Link unavailable",
+    "legal": "Legal information",
+    "pending": "The official text for this page is being prepared.",
+    "links": {
+      "hotelPolicies": "Hotel Policies",
+      "privacyPolicy": "Privacy Policy",
+      "cookiePolicy": "Cookie Policy",
+      "termsAndConditions": "Terms & Conditions"
+    }
+  },
+  "facilities": {
+    "eyebrow": "BEYOND YOUR STAY",
+    "heading": "Facilities & Services",
+    "previous": "Previous group of facilities",
+    "next": "Next group of facilities",
+    "items": {
+      "indoorPool": "Indoor Swimming Pool",
+      "outdoorPool": "Outdoor Olympic Pool",
+      "waterland": "Waterland",
+      "fitness": "Fitness Centre",
+      "spa": "Spa & Wellness",
+      "sauna": "Sauna & Hammam",
+      "restaurants": "Restaurants",
+      "cafe": "Café & Lounge",
+      "weddings": "Wedding Halls",
+      "meetings": "Conference & Meeting Rooms",
+      "gardens": "Gardens",
+      "parking": "Parking",
+      "airportPickup": "Airport Pick-up",
+      "roomService": "24-Hour Room Service",
+      "wifi": "Complimentary Wi-Fi",
+      "laundry": "Laundry & Dry Cleaning",
+      "business": "Business Centre",
+      "security": "24-Hour Security"
+    }
+  },
+  "rooms": {
+    "heroEyebrow": "THE ART OF A REFINED STAY",
+    "eyebrow": "STAY IN ELEGANCE",
+    "title": "Rooms & Suites",
+    "description": "Thoughtfully designed spaces where refined elegance, comfort and tranquillity come together for an exceptional stay in Baghdad.",
+    "gallery": "Room image carousel",
+    "previous": "Previous room",
+    "next": "Next room",
+    "viewAll": "VIEW ALL ROOMS & SUITES",
+    "explore": "EXPLORE ROOM",
+    "tour": "360° VIRTUAL TOUR",
+    "tourUnavailable": "A virtual tour is not available for this room yet.",
+    "area": "Room size",
+    "areaUnit": "m²",
+    "bed": "Bed",
+    "guests": "Guests",
+    "pending": "Room photos and details will be available soon.",
+    "photoPending": "Room photo coming soon",
+    "bedrooms": "Bedrooms",
+    "livingRooms": "Living rooms",
+    "amenitiesHeading": "Amenities",
+    "listSeparator": ", ",
+    "beds": {
+      "single": "1 Single Bed",
+      "one": "1 Bed",
+      "two": "2 Beds",
+      "three": "3 Beds",
+      "king": "1 King Size Bed"
+    },
+    "amenities": {
+      "privateBathroom": "Private bathroom",
+      "minibar": "Minibar",
+      "airConditioning": "Air conditioning",
+      "flatScreenTv": "Flat-screen TV",
+      "teaCoffee": "Tea & coffee facilities",
+      "seatingArea": "Seating area",
+      "safe": "Safety deposit box"
+    },
+    "types": {
+      "classic-room": {
+        "name": "Classic Room",
+        "description": "An inviting retreat for the solo traveller, combining understated elegance with thoughtfully arranged comforts across 22 square metres."
+      },
+      "twin-bed-room": {
+        "name": "Twin Bed Room",
+        "description": "A welcoming space featuring two separate beds, contemporary comforts and a relaxed atmosphere for guests travelling together."
+      },
+      "deluxe-room": {
+        "name": "Deluxe Room",
+        "description": "A spacious and elegantly appointed room, complemented by a comfortable seating area and carefully selected amenities."
+      },
+      "junior-suite": {
+        "name": "Junior Suite",
+        "description": "A refined retreat offering a separate bedroom and living room, designed for moments of relaxation in a more spacious and private setting."
+      },
+      "family-suite": {
+        "name": "Family Suite",
+        "description": "Thoughtfully arranged for shared experiences, the Family Suite features two separate bedrooms and a welcoming living room, offering space and comfort for the whole family."
+      },
+      "business-suite": {
+        "name": "Business Suite",
+        "description": "A distinguished setting for the business traveller, featuring a separate living room and a king-size bed, where productivity and relaxation find their balance."
+      },
+      "executive-suite": {
+        "name": "Executive Suite",
+        "description": "An elevated accommodation experience featuring a separate bedroom and an inviting living room, with generous spaces and distinctive interior details."
+      }
+    },
+    "bookRoom": "BOOK THIS ROOM",
+    "openPhoto": "Enlarge photo",
+    "closePhoto": "Close photo",
+    "photoNumber": "Photo",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo"
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "AL YARMOUK INTERNATIONAL HOTEL",
+      "heading": "A Legacy of Hospitality"
+    },
+    "breadcrumb": "Breadcrumb",
+    "identity": {
+      "heading": "The Art of Iraqi Hospitality",
+      "imageAlt": "The reception lobby at Al Yarmouk International Hotel",
+      "paragraphs": [
+        "Located in Baghdad’s business district, Al Yarmouk International Hotel offers a five-star hospitality experience that brings together contemporary comfort and the warmth of Iraqi tradition.",
+        "The hotel features 127 rooms and suites across seven accommodation categories, complemented by a diverse collection of restaurants serving Middle Eastern, Italian, Asian and American cuisines.",
+        "Beyond accommodation, guests can enjoy indoor and outdoor swimming pools, wellness facilities, a fully equipped gym and inviting recreational spaces. The hotel's meeting and event venues accommodate gatherings ranging from 15 to 1,500 attendees."
+      ]
+    },
+    "statistics": {
+      "heading": "AL YARMOUK IN NUMBERS",
+      "metrics": {
+        "stars": "Star Hospitality",
+        "rooms": "Rooms & Suites",
+        "categories": "Accommodation Categories",
+        "pools": "Swimming Pools",
+        "events": "Event Capacity"
+      }
+    },
+    "location": {
+      "heading": "Perfectly Positioned in Baghdad",
+      "address": "4 Streets, Al Yarmouk, Baghdad, Iraq",
+      "landmarks": {
+        "airport": "Baghdad International Airport",
+        "tower": "Baghdad Tower",
+        "mansourMall": "Al Mansour Mall",
+        "baghdadMall": "Baghdad Mall",
+        "fair": "Baghdad International Fair",
+        "zawraa": "Al Zawraa Park"
+      },
+      "km": "km",
+      "approximate": "Distances are approximate.",
+      "contact": "Hotel contact details",
+      "mapTitle": "Map of Al Yarmouk International Hotel in Baghdad",
+      "directions": "GET DIRECTIONS"
+    }
+  },
+  "links": {
+    "home": "Home",
+    "accommodation": "Rooms & Suites",
+    "dining": "Dining",
+    "pools": "Pools",
+    "spaFitness": "Spa & Fitness",
+    "weddings": "Weddings",
+    "meetings": "Meetings & Conferences",
+    "clubGardens": "Club & Gardens",
+    "membership": "Membership",
+    "tours": "Virtual Tours",
+    "gallery": "Gallery",
+    "about": "About Us",
+    "contact": "Contact"
+  }
+}

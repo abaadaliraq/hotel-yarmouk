@@ -1,0 +1,358 @@
+.wedding-page {
+  --wedding-field-border: #d8cdbb;
+  --wedding-warm-white: #fffdf9;
+  --wedding-text: #655e54;
+  background: var(--ivory);
+  color: var(--dark-brown);
+  padding-block-end: clamp(3.5rem, 9vw, 7rem);
+}
+
+.wedding-page .internal-hero > img {
+  object-position: center 48%;
+}
+
+.wedding-page .internal-hero::after {
+  background: linear-gradient(rgb(25 17 12 / 34%), rgb(25 17 12 / 48%));
+}
+
+.wedding-breadcrumb {
+  max-inline-size: 1360px;
+  margin-inline: auto;
+  padding: 1.25rem clamp(1rem, 5vw, 3.5rem) 0;
+  color: var(--wedding-text);
+  font-size: 0.875rem;
+}
+
+.wedding-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.wedding-breadcrumb span {
+  margin-inline-end: 0.5rem;
+  color: var(--dark-gold);
+}
+
+.wedding-breadcrumb a:hover,
+.wedding-contact a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.wedding-mark {
+  display: block;
+  margin-inline: auto;
+  color: var(--gold);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.9;
+}
+
+.wedding-intro {
+  inline-size: min(calc(100% - 2rem), 800px);
+  margin-inline: auto;
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  text-align: center;
+}
+
+.wedding-page :is(.wedding-intro, .wedding-inquiry__heading) h2 {
+  margin-block: 0.75rem 1.25rem;
+  color: var(--dark-gold);
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+.wedding-intro p,
+.wedding-inquiry__heading p {
+  color: var(--wedding-text);
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+
+.wedding-intro p + p {
+  margin-block-start: 0.85rem;
+}
+
+.wedding-intro__cta {
+  display: grid;
+  grid-template-columns: minmax(8px, 1fr) auto minmax(8px, 1fr);
+  align-items: center;
+  gap: clamp(0.5rem, 3vw, 2.25rem);
+  max-inline-size: 40rem;
+  margin: 1.75rem auto 0;
+}
+
+.wedding-intro__cta::before,
+.wedding-intro__cta::after {
+  block-size: 1px;
+  background: var(--light-rule);
+  content: "";
+}
+
+.wedding-gallery__viewport {
+  overflow: hidden;
+}
+
+.wedding-gallery__track {
+  display: flex;
+  touch-action: pan-y pinch-zoom;
+}
+
+.wedding-gallery {
+  --gallery-photo-width: 70vw;
+  --gallery-gap: clamp(0.75rem, 2.2vw, 1.875rem);
+}
+
+.wedding-gallery[data-ready="false"] .wedding-gallery__track {
+  margin-inline-start: calc((100% - var(--gallery-photo-width) - var(--gallery-gap)) / 2);
+}
+
+.wedding-gallery__slide {
+  flex: 0 0 calc(var(--gallery-photo-width) + var(--gallery-gap));
+  min-inline-size: 0;
+  padding-inline: calc(var(--gallery-gap) / 2);
+}
+
+.wedding-gallery__photo {
+  position: relative;
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--dark-brown);
+  cursor: zoom-in;
+}
+
+.wedding-gallery__photo img {
+  object-fit: cover;
+}
+
+.wedding-gallery__photo:focus-visible {
+  outline: 2px solid var(--champagne);
+  outline-offset: -5px;
+}
+
+.wedding-gallery__controls,
+.wedding-lightbox__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 2vw, 1.75rem);
+  margin: 1.125rem auto 0;
+}
+
+.wedding-gallery__controls progress {
+  inline-size: min(56vw, 28rem);
+  block-size: 2px;
+  appearance: none;
+  border: 0;
+  background: var(--light-rule);
+  color: var(--dark-gold);
+}
+
+.wedding-gallery__controls progress::-webkit-progress-bar { background: var(--light-rule); }
+.wedding-gallery__controls progress::-webkit-progress-value { background: var(--dark-gold); }
+.wedding-gallery__controls progress::-moz-progress-bar { background: var(--dark-gold); }
+
+.wedding-gallery__controls button,
+.wedding-lightbox button {
+  display: grid;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  place-items: center;
+  color: var(--dark-gold);
+  cursor: pointer;
+}
+
+.wedding-gallery__controls button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.wedding-lightbox {
+  inset: 0;
+  margin: auto;
+  max-width: none;
+  max-height: none;
+  inline-size: 100%;
+  block-size: 100%;
+  padding: 1rem;
+  background: transparent;
+  color: var(--ivory);
+}
+
+.wedding-lightbox[open] { display: grid; place-items: center; }
+.wedding-lightbox::backdrop { background: rgb(23 17 13 / 95%); }
+
+.wedding-lightbox__panel {
+  display: grid;
+  inline-size: min(100%, 1200px);
+  gap: 0.5rem;
+}
+
+.wedding-lightbox button { color: var(--champagne); }
+.wedding-lightbox__close { justify-self: end; }
+.wedding-lightbox__controls { margin-block-start: 0; }
+
+.wedding-lightbox__image {
+  position: relative;
+  block-size: min(70dvh, 760px);
+}
+
+.wedding-lightbox__image img { object-fit: contain; }
+
+.wedding-inquiry {
+  inline-size: min(calc(100% - 2rem), 1050px);
+  margin: clamp(3rem, 8vw, 6.5rem) auto 0;
+  padding: clamp(1.125rem, 5vw, 4.5rem);
+  border: 1px solid var(--gold);
+  background: var(--wedding-warm-white);
+}
+
+.wedding-inquiry__heading {
+  margin-block-end: clamp(1.5rem, 4vw, 2.5rem);
+  text-align: center;
+}
+
+.wedding-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.375rem 1.5rem;
+  margin-block-start: 0.875rem;
+  color: var(--dark-gold);
+  font-size: 0.9375rem;
+  font-style: normal;
+}
+
+.wedding-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.125rem clamp(1rem, 3vw, 2rem);
+}
+
+.wedding-form__field {
+  display: grid;
+  min-inline-size: 0;
+  gap: 0.35rem;
+}
+
+.wedding-form__field--wide,
+.wedding-form__actions {
+  grid-column: 1 / -1;
+}
+
+.wedding-form :is(input, select, textarea) {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 48px;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--wedding-field-border);
+  border-radius: 0;
+  accent-color: var(--dark-gold);
+  background: var(--wedding-warm-white);
+  color: var(--dark-brown);
+}
+
+.wedding-form select { appearance: auto; }
+.wedding-form input[dir="ltr"]:dir(ltr) { text-align: start; }
+.wedding-form textarea { resize: vertical; }
+
+.wedding-form :is(input, select, textarea):focus {
+  outline: 1px solid var(--dark-gold);
+  outline-offset: 0;
+}
+
+.wedding-form [aria-invalid="true"] { border-color: #925041; }
+.wedding-form__error { color: #854234; font-size: 0.875rem; }
+
+.wedding-form__actions {
+  display: grid;
+  justify-items: center;
+  gap: 0.625rem;
+  margin-block-start: 0.5rem;
+  text-align: center;
+}
+
+.wedding-form__actions p {
+  color: var(--wedding-text);
+  font-size: 0.875rem;
+  text-wrap: pretty;
+}
+
+.wedding-form__actions p:empty { display: none; }
+.wedding-form__actions button { margin-block: 0.5rem 0; }
+
+@media (max-width: 650px) {
+  .wedding-gallery { --gallery-photo-width: 86vw; }
+  .wedding-form { grid-template-columns: minmax(0, 1fr); }
+}
+
+
+.wedding-page .internal-hero:not(:has(> img)) {
+  background: radial-gradient(ellipse at 50% 60%, #51402f, var(--dark-brown) 72%);
+}
+
+.event-gallery-pending {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.75rem;
+  inline-size: min(70vw, 1080px);
+  min-block-size: clamp(12rem, 35vw, 29rem);
+  margin-inline: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--light-rule);
+  background: var(--wedding-warm-white);
+  color: var(--wedding-text);
+  text-align: center;
+}
+
+.meeting-venues {
+  inline-size: min(calc(100% - 2rem), 960px);
+  margin: 0 auto clamp(3rem, 7vw, 5rem);
+}
+
+.meeting-venues > h2 {
+  margin-block-end: 0.85rem;
+  color: var(--dark-gold);
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 400;
+}
+
+.meeting-venues li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: 0.5rem 2rem;
+  padding: 1.125rem 0;
+  border-block-start: 1px solid var(--light-rule);
+}
+
+.meeting-venues li:last-child {
+  border-block-end: 1px solid var(--light-rule);
+}
+
+.meeting-venues h3 { font-size: 1.25rem; font-weight: 500; }
+.meeting-venues dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1rem; }
+.meeting-venues dt { display: flex; align-items: center; gap: 0.4rem; color: var(--wedding-text); }
+.meeting-venues dt svg { flex: none; color: var(--dark-gold); }
+.meeting-venues dd { margin-inline-start: 1.6rem; }
+
+@media (max-width: 650px) {
+  .event-gallery-pending { inline-size: 86vw; }
+  .meeting-venues li { grid-template-columns: minmax(0, 1fr); }
+}
+
+
+.wedding-page[data-event-kind="weddings"] .wedding-gallery {
+  --gallery-photo-width: min(62vw, 700px);
+}
+
+@media (max-width: 650px) {
+  .wedding-page[data-event-kind="weddings"] .wedding-gallery {
+    --gallery-photo-width: 80vw;
+  }
+}

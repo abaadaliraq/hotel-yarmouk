@@ -1,9 +1,28 @@
+import { networkInterfaces } from "node:os";
 import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
+
+function localDevOrigins() {
+  const privateIPv4 = /^(?:10\.|172\.(?:1[6-9]|2\d|3[01])\.|192\.168\.)/;
+  const localAddresses = Object.values(networkInterfaces()).flatMap((interfaces) => interfaces ?? []);
+  return [...new Set(
+    localAddresses
+      .filter(({ address, family, internal }) => family === "IPv4" && !internal && privateIPv4.test(address))
+      .map(({ address }) => address),
+  )];
+}
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    localPatterns: [
+      { pathname: "/images/rooms/*.webp" },
+      { pathname: "/images/weddings/*" },
+      { pathname: "/images/meetings/*.webp" },
+      { pathname: "/**", search: "" },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
@@ -14,4 +33,9 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default function config(phase: string): NextConfig {
+  if (phase === PHASE_DEVELOPMENT_SERVER) {
+    return { ...nextConfig, allowedDevOrigins: localDevOrigins() };
+  }
+  return nextConfig;
+}

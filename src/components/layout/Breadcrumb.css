@@ -1,0 +1,21 @@
+.page-breadcrumb {
+  padding-block: 1.05rem;
+  border-block-end: 1px solid var(--light-rule);
+  color: var(--signature-outline-text);
+  font-size: 0.9rem;
+}
+
+.page-breadcrumb :is(ol, li) {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.page-breadcrumb a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.page-breadcrumb a:focus-visible {
+  outline-color: var(--dark-gold);
+}

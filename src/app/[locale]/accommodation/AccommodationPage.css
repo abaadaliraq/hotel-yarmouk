@@ -1,0 +1,19 @@
+.accommodation-page {
+  background: var(--ivory);
+  color: var(--dark-brown);
+}
+
+.accommodation-page .internal-hero__title h1 {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+}
+
+.accommodation-page__breadcrumb {
+  inline-size: min(100% - 2 * clamp(1rem, 4vw, 4rem), 1280px);
+  margin-inline: auto;
+}
+
+@media (max-width: 650px) {
+  .accommodation-page .internal-hero__title h1 {
+    font-size: clamp(2.375rem, 8vw, 2.75rem);
+  }
+}
