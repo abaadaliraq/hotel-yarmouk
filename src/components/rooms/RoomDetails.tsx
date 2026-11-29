@@ -33,14 +33,14 @@ export function RoomDetails({ room, labels, language, tag }: {
             </div>
           )}
           <div className="room-detail__actions">
-            <SignatureButton variant="gold" size="md" href={room.bookingUrl}>{labels.bookRoom}</SignatureButton>
+            <SignatureButton variant="gold" size="sm" href={room.bookingUrl} aria-label={labels.bookRoom}>{labels.detailActions.book}</SignatureButton>
             {room.virtualTourUrl ? (
-              <SignatureButton variant="outline" size="md" href={room.virtualTourUrl}>{labels.tour}</SignatureButton>
+              <SignatureButton variant="outline" size="sm" href={room.virtualTourUrl} aria-label={labels.tour}>{labels.detailActions.tour}</SignatureButton>
             ) : (
-              <SignatureButton variant="outline" size="md" disabled>{labels.tour}</SignatureButton>
+              <SignatureButton variant="outline" size="sm" disabled aria-label={labels.tour}>{labels.detailActions.tour}</SignatureButton>
             )}
-            <SignatureButton variant="outline" size="md" href={localizedPath(language, accommodationPath)}>
-              {labels.viewAll}
+            <SignatureButton variant="outline" size="sm" href={localizedPath(language, accommodationPath)} aria-label={labels.viewAll}>
+              {labels.detailActions.rooms}
             </SignatureButton>
             {!room.virtualTourUrl && <p className="room-detail__tour-note">{labels.tourUnavailable}</p>}
           </div>

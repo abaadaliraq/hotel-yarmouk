@@ -284,6 +284,7 @@
         "description": "An elevated accommodation experience featuring a separate bedroom and an inviting living room, with generous spaces and distinctive interior details."
       }
     },
+    "detailActions": { "book": "Book Room", "tour": "360° Tour", "rooms": "All Rooms" },
     "bookRoom": "BOOK THIS ROOM",
     "openPhoto": "Enlarge photo",
     "closePhoto": "Close photo",

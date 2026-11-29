@@ -302,10 +302,27 @@ html[dir="rtl"] .room-lightbox__controls svg {
 }
 
 .room-detail__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.25rem, 1.3vw, 0.625rem);
+  max-inline-size: 30rem;
   margin-block-start: 1.5rem;
+}
+
+.room-detail__actions .signature-button {
+  --signature-width: 0px;
+  inline-size: 100%;
+  padding: 0.25rem clamp(0.625rem, 1.5vw, 0.9rem);
+  font-size: clamp(0.75rem, 1.5vw, 0.9375rem);
+  line-height: 1.1;
+}
+
+.room-detail__actions .signature-button__artwork {
+  inset-block: 2px;
+}
+
+.room-detail__actions .signature-button:lang(en) {
+  letter-spacing: 0.06em;
 }
 
 .room-detail__actions button:disabled {
@@ -313,7 +330,7 @@ html[dir="rtl"] .room-lightbox__controls svg {
 }
 
 .room-detail__tour-note {
-  flex-basis: 100%;
+  grid-column: 1 / -1;
   font-size: 0.875rem;
 }
 

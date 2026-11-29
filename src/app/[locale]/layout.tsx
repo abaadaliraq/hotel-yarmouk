@@ -8,6 +8,7 @@ import { messages } from "@/i18n";
 import { isLanguage, languageKeys, languages } from "@/i18n/routing";
 import logo from "../../../public/images/logo.png";
 import "../globals.css";
+import "../MobileLayout.css";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],

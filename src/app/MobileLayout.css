@@ -1,0 +1,37 @@
+@media (max-width: 767px) {
+  .hero {
+    min-block-size: 0;
+    padding-block-start: var(--header-top-height);
+  }
+
+  .hero__viewport {
+    position: relative;
+    block-size: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero .hero__media {
+    inset-block: 0;
+    animation: none;
+  }
+
+  .hero__media img {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .site-header .top-bar__end .signature-button[data-size="sm"] {
+    --signature-width: 0px;
+    inline-size: clamp(70px, 22vw, 86px);
+    padding-inline: 0.7rem;
+    font-size: 0.8125rem;
+  }
+
+  .top-bar__end .signature-button__artwork {
+    inset-block: 4px;
+  }
+
+  .top-bar__end .signature-button:lang(en) {
+    letter-spacing: 0.085em;
+  }
+}
