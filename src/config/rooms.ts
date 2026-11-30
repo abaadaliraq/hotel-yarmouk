@@ -1,4 +1,3 @@
-import { hotelBookingUrl } from "@/config/booking";
 import { listPublicImages, versionedPublicImage } from "@/config/publicImages";
 import { messages, type Messages } from "@/i18n";
 import type { Language } from "@/i18n/routing";
@@ -16,7 +15,6 @@ type RoomRecord = {
   guestCapacity?: number;
   amenities: readonly Amenity[];
   virtualTourUrl?: `https://my.matterport.com/${string}`;
-  bookingUrl?: string;
   photoFolder?: `/images/rooms/${string}`;
 };
 
@@ -96,7 +94,7 @@ export function getRoomDetails(language: Language, slug: string) {
 
   const { summary, gallery } = getRoomPresentation(room, language);
 
-  return { ...summary, gallery, bookingUrl: room.bookingUrl ?? hotelBookingUrl };
+  return { ...summary, gallery };
 }
 
 export type RoomSummary = ReturnType<typeof getRoomPresentation>["summary"];

@@ -1,10 +1,11 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { bookingPath } from "@/config/booking";
 import { legalPages } from "@/config/legalPages";
 import { legacyEventsPath, meetingsPath, navigation } from "@/config/navigation";
 import { messages } from "@/i18n";
 import { defaultLanguage, isLanguage, languageCookie, languages, localizedPath, type Language } from "@/i18n/routing";
 
-const knownPaths = new Set<string>([...navigation, ...legalPages].map(({ path }) => path));
+const knownPaths = new Set<string>([bookingPath, ...[...navigation, ...legalPages].map(({ path }) => path)]);
 
 function missingPage(language: Language) {
   // Respond before Next.js starts streaming a layout for an unknown route.

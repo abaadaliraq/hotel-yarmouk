@@ -1,0 +1,86 @@
+.booking-page {
+  padding-block: clamp(1.25rem, 3vw, 2rem) clamp(3.5rem, 7vw, 6rem);
+  background: var(--ivory);
+  color: var(--dark-brown);
+}
+
+.booking-page__shell {
+  inline-size: min(calc(100% - 2.5rem), 48rem);
+  margin-inline: auto;
+}
+
+.booking-page__heading {
+  padding-block: clamp(1.75rem, 5vw, 3.5rem) 1.5rem;
+  border-block-end: 1px solid var(--light-rule);
+}
+
+.booking-page__heading h1 {
+  color: var(--dark-gold);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.booking-page__heading p {
+  max-inline-size: 55ch;
+  margin-block-start: 0.8rem;
+  line-height: 1.65;
+}
+
+.booking-page__content > p {
+  margin-block-start: 1.5rem;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+  margin-block-start: 1.5rem;
+}
+
+.booking-form label {
+  display: grid;
+  min-inline-size: 0;
+  gap: 0.35rem;
+}
+
+.booking-form label > span {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.booking-form :is(input, select) {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 46px;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--light-rule);
+  border-radius: 0;
+  background: var(--white);
+  color: var(--dark-brown);
+  font-size: 1rem;
+}
+
+.booking-form :is(input, select):focus-visible {
+  outline: 1px solid var(--dark-gold);
+  outline-offset: 2px;
+}
+
+.booking-form__actions,
+.booking-form__error {
+  grid-column: 1 / -1;
+}
+
+.booking-form__actions {
+  margin-block-start: 0.65rem;
+}
+
+.booking-form__error {
+  color: #872e27;
+}
+
+@media (max-width: 580px) {
+  .booking-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

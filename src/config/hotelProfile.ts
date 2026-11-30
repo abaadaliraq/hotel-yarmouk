@@ -17,8 +17,7 @@ export const nearbyLandmarks = [
 
 export const hotelContact = {
   phones: [
-    { label: "+964 781 220 4560", dial: "+9647812204560" },
-    { label: "+964 784 446 4440", dial: "+9647844464440" },
+    { label: "07834000009", dial: "+9647834000009" },
   ],
   email: "info@alyarmoukhotel.com",
   mapEmbed: "https://maps.google.com/maps?iwloc=near&output=embed&q=al+yarmouk+international++hotel&t=m&z=14",

@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { SignatureButton } from "@/components/ui/SignatureButton";
+import { roomBookingHref } from "@/config/booking";
 import { accommodationPath } from "@/config/navigation";
 import type { RoomDetail } from "@/config/rooms";
 import type { Messages } from "@/i18n";
@@ -33,7 +34,7 @@ export function RoomDetails({ room, labels, language, tag }: {
             </div>
           )}
           <div className="room-detail__actions">
-            <SignatureButton variant="gold" size="sm" href={room.bookingUrl} aria-label={labels.bookRoom}>{labels.detailActions.book}</SignatureButton>
+            <SignatureButton variant="gold" size="sm" href={roomBookingHref(language, room.id)} aria-label={labels.bookRoom}>{labels.detailActions.book}</SignatureButton>
             {room.virtualTourUrl ? (
               <SignatureButton variant="outline" size="sm" href={room.virtualTourUrl} aria-label={labels.tour}>{labels.detailActions.tour}</SignatureButton>
             ) : (

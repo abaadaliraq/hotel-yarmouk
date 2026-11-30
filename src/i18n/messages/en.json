@@ -35,6 +35,26 @@
       "qasrAlArab": "Qasr Al Arab Hotel"
     }
   },
+  "bookingPage": {
+    "title": "Request a Room Reservation",
+    "intro": "Enter your stay details, then send the prepared message to the hotel in WhatsApp. The hotel will confirm availability.",
+    "loading": "Loading reservation form…",
+    "selectRoom": "Select a room",
+    "submit": "Continue to WhatsApp",
+    "messageHeading": "Room reservation request — Al Yarmouk International Hotel",
+    "fields": {
+      "name": "Full name",
+      "room": "Room type",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "guests": "Number of guests"
+    },
+    "errors": {
+      "name": "Enter your name.",
+      "checkIn": "Choose today or a later check-in date.",
+      "checkOut": "Choose a check-out date after check-in."
+    }
+  },
   "diningPage": {
     "description": "Enjoy a breakfast buffet and a selection of meals at La Pizza, inside Al Yarmouk International Hotel.",
     "hoursLabel": "Opening hours",

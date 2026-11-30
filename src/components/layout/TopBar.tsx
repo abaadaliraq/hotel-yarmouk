@@ -34,7 +34,7 @@ export function TopBar({ labels, language, pathname, menuOpen, onOpenMenu }: {
       <HotelLogo href={pathname === home ? `${home}#home` : home} label={labels.hotel} />
 
       <div className="top-bar__end">
-        <BookNowButton label={labels.book} shortLabel={labels.bookShort} />
+        <BookNowButton label={labels.book} shortLabel={labels.bookShort} language={language} />
       </div>
 
       <Navigation {...{ labels, language, pathname, menuOpen, onOpenMenu }} />
