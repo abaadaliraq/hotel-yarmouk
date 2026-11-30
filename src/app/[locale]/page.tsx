@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { AboutSection } from "@/components/home/AboutSection";
+import { ExploreBaghdadSection } from "@/components/home/ExploreBaghdadSection";
 import { FacilitiesSection } from "@/components/home/FacilitiesSection";
 import { Hero } from "@/components/home/Hero";
 import { HotelSelectorSlot } from "@/components/home/HotelSelectorSlot";
@@ -21,6 +22,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <RoomsSection language={locale} />
       <FacilitiesSection language={locale} />
       <VirtualExperienceSection language={locale} />
+      <ExploreBaghdadSection language={locale} />
     </main>
   );
 }

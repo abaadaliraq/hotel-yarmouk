@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { RoomDetails } from "@/components/rooms/RoomDetails";
 import { getRoomDetails, rooms } from "@/config/rooms";
 import { messages } from "@/i18n";
@@ -24,7 +25,15 @@ export async function generateMetadata({ params }: RoomPageProps): Promise<Metad
   return { title: room.name, description: room.description };
 }
 
-export default async function RoomPage({ params }: RoomPageProps) {
+export default function RoomPage(props: RoomPageProps) {
+  return (
+    <Suspense fallback={<main className="rooms-page" aria-busy="true" />}>
+      <RoomPageContent {...props} />
+    </Suspense>
+  );
+}
+
+async function RoomPageContent({ params }: RoomPageProps) {
   const { room, locale } = await getPageRoom(params);
   return <RoomDetails room={room} labels={messages[locale].rooms} language={locale} tag={languages[locale].tag} />;
 }

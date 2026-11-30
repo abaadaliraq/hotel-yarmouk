@@ -35,6 +35,41 @@
       "qasrAlArab": "Qasr Al Arab Hotel"
     }
   },
+  "diningPage": {
+    "description": "Enjoy a breakfast buffet and a selection of meals at La Pizza, inside Al Yarmouk International Hotel.",
+    "hoursLabel": "Opening hours",
+    "hours": "9:00 AM to midnight",
+    "menuLabel": "On the menu",
+    "menu": "Breakfast buffet and a variety of meals",
+    "gallery": "La Pizza photo gallery",
+    "imageAlt": "La Pizza restaurant at Al Yarmouk International Hotel",
+    "photoPending": "Restaurant photos coming soon"
+  },
+  "poolsPage": {
+    "eyebrow": "AL YARMOUK INTERNATIONAL HOTEL",
+    "description": "Enjoy a swim at the indoor or outdoor pool at Al Yarmouk International Hotel.",
+    "gallery": "Pool photo gallery",
+    "pause": "Pause gallery",
+    "resume": "Resume gallery",
+    "photo": "Pool photo",
+    "hoursLabel": "Opening hours for both pools",
+    "hours": "9:00 AM to 6:00 PM",
+    "photoPending": "Pool photos coming soon"
+  },
+  "exploreBaghdad": {
+    "title": "Explore Baghdad",
+    "description": "Browse the bookshops of old Baghdad, trace its Abbasid heritage and take a break in one of the city’s green spaces.",
+    "openMap": "View on map",
+    "website": "Official website",
+    "destinations": {
+      "mutanabbi": { "name": "Al-Mutanabbi Street", "description": "A meeting place for readers, with bookshops and stalls near the Tigris." },
+      "rashid": { "name": "Al-Rashid Street", "description": "A historic street flanked by old markets and heritage buildings." },
+      "antiques": { "name": "House of Antiques", "description": "A traditional Baghdadi courtyard house with a collection of antiques on Abu Nuwas Street." },
+      "zawraa": { "name": "Al-Zawraa Park", "description": "An expansive park on the Karkh side of the city for a stroll or a family outing." },
+      "mustansiriya": { "name": "Al-Mustansiriya Madrasa", "description": "A historic Abbasid school built beside the Tigris in old Baghdad." },
+      "abbasidPalace": { "name": "Abbasid Palace", "description": "A riverside landmark on the east bank of the Tigris, distinguished by its ornamented brickwork." }
+    }
+  },
   "virtualExperience": {
     "eyebrow": "A CLOSER LOOK",
     "heading": "Experience Before You Arrive",
@@ -264,8 +299,12 @@
         "description": "A welcoming space featuring two separate beds, contemporary comforts and a relaxed atmosphere for guests travelling together."
       },
       "deluxe-room": {
-        "name": "Deluxe Room",
+        "name": "Deluxe Room — Design 1",
         "description": "A spacious and elegantly appointed room, complemented by a comfortable seating area and carefully selected amenities."
+      },
+      "deluxe-room-2": {
+        "name": "Deluxe Room — Design 2",
+        "description": "A second design within the Deluxe Room category, with its own 360° virtual tour."
       },
       "junior-suite": {
         "name": "Junior Suite",

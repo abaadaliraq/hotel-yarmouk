@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { navigation } from "@/config/navigation";
+import { exploreBaghdadSectionId, homePath, navigation } from "@/config/navigation";
 import type { Messages } from "@/i18n";
 import { localizedPath, type Language } from "@/i18n/routing";
 import { MenuToggle, type OpenMenu } from "./MenuToggle";
@@ -22,12 +22,20 @@ export function NavigationItems({ labels, language, pathname, desktop, onNavigat
   desktop?: boolean;
   onNavigate?: () => void;
 }) {
-  const items = desktop ? navigation.filter((item) => item.desktop) : navigation;
+  const visibleItems = navigation.filter((item) => !("hidden" in item && item.hidden) && (!desktop || item.desktop));
+  const exploreBaghdad = {
+    key: exploreBaghdadSectionId,
+    href: `${localizedPath(language, homePath)}#${exploreBaghdadSectionId}`,
+    label: labels.exploreBaghdad.title,
+  };
+  const items = visibleItems.flatMap(({ key, path }) => {
+    const link = { key, href: localizedPath(language, path), label: labels.links[key] };
+    return key === "pools" ? [link, exploreBaghdad] : [link];
+  });
 
   return (
     <ul className="nav-items">
-      {items.map(({ key, path }) => {
-        const href = localizedPath(language, path);
+      {items.map(({ key, href, label }) => {
         return (
           <li key={key}>
             <Link
@@ -36,7 +44,7 @@ export function NavigationItems({ labels, language, pathname, desktop, onNavigat
               aria-current={pathname === href ? "page" : undefined}
               onNavigate={onNavigate}
             >
-              {labels.links[key]}
+              {label}
             </Link>
           </li>
         );

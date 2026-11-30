@@ -1,0 +1,113 @@
+.explore-baghdad {
+  padding: clamp(3.5rem, 7vw, 6rem) clamp(1.25rem, 5vw, 5rem);
+  border-block-start: 1px solid var(--light-rule);
+  background: var(--ivory);
+  color: var(--dark-brown);
+}
+
+.explore-baghdad__layout {
+  max-inline-size: 1280px;
+  margin-inline: auto;
+}
+
+.explore-baghdad__intro {
+  margin-block-end: clamp(1.75rem, 4vw, 3rem);
+}
+
+.explore-baghdad__intro h2 {
+  color: var(--dark-gold);
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.explore-baghdad__intro p {
+  max-inline-size: 58ch;
+  margin-block-start: 0.9rem;
+  color: var(--signature-outline-text);
+  line-height: 1.7;
+}
+
+.explore-baghdad__destinations {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.explore-baghdad__destination {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  padding-block-end: 0.9rem;
+  border-block-end: 1px solid var(--light-rule);
+}
+
+.explore-baghdad__photo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  background: color-mix(in srgb, var(--champagne) 25%, var(--ivory));
+  color: var(--dark-gold);
+}
+
+.explore-baghdad__photo img {
+  object-fit: cover;
+}
+
+.explore-baghdad__destination h3 {
+  margin-block-start: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.explore-baghdad__destination p {
+  margin-block: 0.35rem 0.55rem;
+  color: var(--signature-outline-text);
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+
+.explore-baghdad__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-block-start: auto;
+}
+
+.explore-baghdad__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-block-size: 44px;
+  color: var(--signature-outline-text);
+  font-size: 0.875rem;
+}
+
+.explore-baghdad__links a:hover {
+  color: var(--dark-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.explore-baghdad__links a:focus-visible {
+  outline-color: var(--dark-gold);
+}
+
+.explore-baghdad__links svg:dir(rtl) {
+  scale: -1 1;
+}
+
+@media (max-width: 980px) {
+  .explore-baghdad__destinations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .explore-baghdad__destinations {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

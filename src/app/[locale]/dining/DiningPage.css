@@ -1,0 +1,59 @@
+.dining-page {
+  background: var(--ivory);
+  color: var(--dark-brown);
+}
+
+.dining-page__shell {
+  inline-size: min(calc(100% - 2.5rem), 76rem);
+  margin-inline: auto;
+}
+
+.dining-page__restaurant {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(2.25rem, 7vw, 6rem);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.dining-page__content h2 {
+  color: var(--dark-gold);
+  font-family: var(--font-serif);
+  font-size: clamp(2.75rem, 5vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1;
+  text-align: match-parent;
+}
+
+.dining-page__content p {
+  max-inline-size: 42ch;
+  margin-block-start: 1rem;
+  line-height: 1.8;
+}
+
+.dining-page__details {
+  margin-block-start: 1.5rem;
+  border-block-end: 1px solid var(--light-rule);
+}
+
+.dining-page__details > div {
+  padding-block: 0.8rem;
+  border-block-start: 1px solid var(--light-rule);
+}
+
+.dining-page__details dt {
+  margin-block-end: 0.25rem;
+  color: var(--dark-gold);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.dining-page__gallery {
+  min-inline-size: 0;
+}
+
+@media (max-width: 760px) {
+  .dining-page__restaurant {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

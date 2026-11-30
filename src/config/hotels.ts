@@ -21,7 +21,7 @@ type HotelDestination =
   | { kind: "missing"; homeHref?: PageUrl }
   | { kind: "preparing" };
 
-const yarmoukPages: readonly HotelPageContext[] = ["home", "about", "accommodation", "weddings", "meetings"];
+const yarmoukPages: readonly HotelPageContext[] = ["home", "about", "accommodation", "dining", "pools", "weddings", "meetings"];
 
 function localPage(path: `/${string}`): Record<Language, PageUrl> {
   return Object.fromEntries(languageKeys.map((language) => [language, localizedPath(language, path)])) as Record<Language, PageUrl>;

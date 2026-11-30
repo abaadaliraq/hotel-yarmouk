@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { LegalArticle } from "@/components/layout/LegalArticle";
 import { legalPages } from "@/config/legalPages";
 import { policyContent } from "@/config/policyContent";
-import { aboutPath, accommodationPath, homePath, meetingsPath, navigation, weddingsPath } from "@/config/navigation";
+import { aboutPath, accommodationPath, diningPath, homePath, meetingsPath, navigation, poolsPath, weddingsPath } from "@/config/navigation";
 import { messages } from "@/i18n";
 import { isLanguage } from "@/i18n/routing";
 
@@ -11,7 +11,7 @@ type SectionProps = PageProps<"/[locale]/[section]">;
 
 export function generateStaticParams() {
   return [...navigation, ...legalPages]
-    .filter(({ path }) => path !== homePath && path !== accommodationPath && path !== aboutPath && path !== weddingsPath && path !== meetingsPath)
+    .filter(({ path }) => path !== homePath && path !== accommodationPath && path !== diningPath && path !== poolsPath && path !== aboutPath && path !== weddingsPath && path !== meetingsPath)
     .map(({ path }) => ({ section: path.slice(1) }));
 }
 

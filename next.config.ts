@@ -18,6 +18,12 @@ const nextConfig: NextConfig = {
   images: {
     localPatterns: [
       { pathname: "/images/rooms/*.webp" },
+      { pathname: "/images/baghdad/*" },
+      { pathname: "/images/dining/la-pizza/*" },
+      { pathname: "/images/pools/hero.*" },
+      { pathname: "/images/pools/gallery/*" },
+      { pathname: "/images/rooms/deluxe-room/*" },
+      { pathname: "/images/rooms/deluxe-room-2/*" },
       { pathname: "/images/weddings/*" },
       { pathname: "/images/meetings/*.webp" },
       { pathname: "/**", search: "" },
