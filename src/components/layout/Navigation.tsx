@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { exploreBaghdadSectionId, homePath, navigation } from "@/config/navigation";
+import { exploreBaghdadSectionId, homePath, navigation, showExploreBaghdad } from "@/config/navigation";
 import type { Messages } from "@/i18n";
 import { localizedPath, type Language } from "@/i18n/routing";
 import { MenuToggle, type OpenMenu } from "./MenuToggle";
@@ -30,7 +30,7 @@ export function NavigationItems({ labels, language, pathname, desktop, onNavigat
   };
   const items = visibleItems.flatMap(({ key, path }) => {
     const link = { key, href: localizedPath(language, path), label: labels.links[key] };
-    return key === "pools" ? [link, exploreBaghdad] : [link];
+    return showExploreBaghdad && key === "pools" ? [link, exploreBaghdad] : [link];
   });
 
   return (

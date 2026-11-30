@@ -1,5 +1,6 @@
 export const homePath = "/";
 export const exploreBaghdadSectionId = "explore-baghdad";
+export const showExploreBaghdad = false;
 export const contactPath = "/contact";
 export const aboutPath = "/about";
 export const weddingsPath = "/weddings";

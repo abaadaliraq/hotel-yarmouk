@@ -6,7 +6,7 @@ import { Hero } from "@/components/home/Hero";
 import { HotelSelectorSlot } from "@/components/home/HotelSelectorSlot";
 import { RoomsSection } from "@/components/home/RoomsSection";
 import { VirtualExperienceSection } from "@/components/home/VirtualExperienceSection";
-import { aboutPath } from "@/config/navigation";
+import { aboutPath, showExploreBaghdad } from "@/config/navigation";
 import { messages } from "@/i18n";
 import { isLanguage, localizedPath } from "@/i18n/routing";
 
@@ -22,7 +22,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <RoomsSection language={locale} />
       <FacilitiesSection language={locale} />
       <VirtualExperienceSection language={locale} />
-      <ExploreBaghdadSection language={locale} />
+      {showExploreBaghdad && <ExploreBaghdadSection language={locale} />}
     </main>
   );
 }
