@@ -20,7 +20,7 @@ export const navigation = [
   { key: "weddings", path: weddingsPath, desktop: true },
   { key: "meetings", path: meetingsPath, desktop: true },
   { key: "clubGardens", path: "/club-gardens", desktop: false, hidden: true, sections: ["hotelClub", "gardens"] },
-  { key: "membership", path: "/membership", desktop: true, sections: ["plans", "benefits", "clubAccess", "inquiry"] },
+  { key: "membership", path: "/membership", desktop: false, sections: ["plans", "benefits", "clubAccess", "inquiry"] },
   { key: "tours", path: virtualToursPath, desktop: false, hidden: true },
   { key: "gallery", path: "/gallery", desktop: false },
   { key: "about", path: aboutPath, desktop: false },

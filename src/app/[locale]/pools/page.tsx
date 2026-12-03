@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { InternalHero } from "@/components/layout/InternalHero";
-import { PoolPhotoLoop } from "./PoolPhotoLoop";
+import { PhotoLoop } from "@/components/ui/PhotoLoop";
 import { poolsPath } from "@/config/navigation";
 import { listPublicImages, versionedPublicImage } from "@/config/publicImages";
 import { messages } from "@/i18n";
@@ -45,9 +45,9 @@ export default async function PoolsPage({ params }: PoolsProps) {
         </div>
 
         {photos.length > 0 ? (
-          <PoolPhotoLoop photos={photos} labels={poolsPage} />
+          <PhotoLoop photos={photos} labels={poolsPage} />
         ) : (
-          <p className="pool-gallery__pending">{poolsPage.photoPending}</p>
+          <p className="pools-page__photo-pending">{poolsPage.photoPending}</p>
         )}
       </div>
     </main>

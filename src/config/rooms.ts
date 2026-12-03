@@ -44,9 +44,24 @@ export const rooms: readonly RoomRecord[] = [
     photoFolder: "/images/rooms/deluxe-room-2",
   },
   { slug: "junior-suite", bedType: "one", bedrooms: 1, livingRooms: 1, amenities: suiteAmenities },
+  {
+    slug: "family-room",
+    bedType: "doubleAndTwins",
+    bedrooms: 2,
+    amenities: [],
+    virtualTourUrl: "https://my.matterport.com/show/?m=CBViUEqbYYZ",
+    photoFolder: "/images/rooms/family-room",
+  },
   { slug: "family-suite", bedType: "three", bedrooms: 2, livingRooms: 1, amenities: suiteAmenities },
   { slug: "business-suite", bedType: "king", bedrooms: 1, livingRooms: 1, amenities: suiteAmenities },
-  { slug: "executive-suite", bedType: "one", bedrooms: 1, livingRooms: 1, amenities: suiteAmenities },
+  {
+    slug: "executive-suite",
+    bedType: "one",
+    bedrooms: 1,
+    livingRooms: 1,
+    amenities: suiteAmenities,
+    virtualTourUrl: "https://my.matterport.com/show/?m=X8RycQCwGcB",
+  },
 ];
 
 export type RoomPhoto = { src: string; alt: string };

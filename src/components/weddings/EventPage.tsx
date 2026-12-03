@@ -8,7 +8,7 @@ import { versionedPublicImage } from "@/config/publicImages";
 import { messages } from "@/i18n";
 import { languages, localizedPath, type Language } from "@/i18n/routing";
 import { EventInquiryForm } from "./EventInquiryForm";
-import { MeetingVenues } from "./MeetingVenues";
+import { EventVenues } from "./EventVenues";
 import { WeddingGallery } from "./WeddingGallery";
 import { WeddingIntroduction } from "./WeddingIntroduction";
 import { WeddingMark } from "./WeddingMark";
@@ -56,7 +56,7 @@ export function EventPage({ locale, kind }: { locale: Language; kind: EventKind 
         </ol>
       </nav>
       <WeddingIntroduction labels={content.introduction} plan={content.form.heading} inquiryId={inquiries[kind].id} />
-      {isMeeting && <MeetingVenues labels={meetingPage.venues} names={meetingPage.form.venues} />}
+      <EventVenues kind={kind} labels={meetingPage.venues} names={meetingPage.form.venues} />
       {photos.length > 0 ? (
         <WeddingGallery photos={photos} label={content.gallery} controls={rooms} dir={languages[locale].direction} compact={!isMeeting} />
       ) : (

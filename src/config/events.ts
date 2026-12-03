@@ -1,7 +1,20 @@
 export const weddingEventTypes = ["wedding", "engagement", "private", "other"] as const;
 export const meetingEventTypes = ["corporate", "conference", "seminar", "workshop", "training", "business", "other"] as const;
-export const meetingVenues = [{ id: "dijla", capacity: 20 }, { id: "furat", capacity: 16 }] as const;
-export const meetingVenueOptions = [...meetingVenues.map(({ id }) => id), "help"] as const;
+type Venue = {
+  id: "dijla" | "furat" | "baghdad" | "umara" | "avenue";
+  capacity?: number;
+  layout?: "uShape";
+  weddings?: true;
+};
+
+export const eventVenues: readonly Venue[] = [
+  { id: "dijla", capacity: 20, layout: "uShape" },
+  { id: "furat", capacity: 16, layout: "uShape" },
+  { id: "baghdad" },
+  { id: "umara" },
+  { id: "avenue", weddings: true },
+];
+export const meetingVenueOptions = [...eventVenues.map(({ id }) => id), "help"] as const;
 
 export type InquiryField =
   | "firstName" | "lastName" | "fullName" | "company" | "jobTitle" | "phone" | "email"

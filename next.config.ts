@@ -18,6 +18,7 @@ const nextConfig: NextConfig = {
   images: {
     localPatterns: [
       { pathname: "/images/rooms/*.webp" },
+      { pathname: "/images/rooms/family-room/*" },
       { pathname: "/images/baghdad/*" },
       { pathname: "/images/dining/la-pizza/*" },
       { pathname: "/images/pools/hero.*" },

@@ -1,7 +1,7 @@
 export const hotelStatistics = [
   { id: "stars", value: 5 },
   { id: "rooms", value: 127 },
-  { id: "categories", value: 7 },
+  { id: "categories", value: 8 },
   { id: "pools", value: 2 },
   { id: "events", value: 1500 },
 ] as const;

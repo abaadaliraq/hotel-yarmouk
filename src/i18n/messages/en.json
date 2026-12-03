@@ -177,7 +177,10 @@
     "gallery": "Photos of Al Yarmouk meeting and conference venues",
     "galleryPending": "Photographs of the meeting venues are coming soon.",
     "venues": {
-      "heading": "Meeting Venues",
+      "heading": "Meeting & Conference Venues",
+      "weddingHeading": "Wedding & Celebration Venue",
+      "meetingUse": "Meetings and conferences",
+      "flexibleUse": "Meetings, conferences, weddings, parties and special occasions",
       "capacity": "Capacity",
       "attendees": "{count} attendees",
       "layout": "Layout",
@@ -211,6 +214,9 @@
       "venues": {
         "dijla": "Dijla Boardroom",
         "furat": "Furat Boardroom",
+        "baghdad": "Baghdad Hall",
+        "umara": "Al-Umara Hall",
+        "avenue": "Avenue Hall",
         "help": "Help Me Choose"
       },
       "selectEvent": "Select an event type",
@@ -294,6 +300,7 @@
     "amenitiesHeading": "Amenities",
     "listSeparator": ", ",
     "beds": {
+      "doubleAndTwins": "1 Double Bed + 2 Single Beds",
       "single": "1 Single Bed",
       "one": "1 Bed",
       "two": "2 Beds",
@@ -330,6 +337,10 @@
         "name": "Junior Suite",
         "description": "A refined retreat offering a separate bedroom and living room, designed for moments of relaxation in a more spacious and private setting."
       },
+      "family-room": {
+        "name": "Family Room",
+        "description": "A family room with a double bed for two, plus a separate adjoining room with two single beds."
+      },
       "family-suite": {
         "name": "Family Suite",
         "description": "Thoughtfully arranged for shared experiences, the Family Suite features two separate bedrooms and a welcoming living room, offering space and comfort for the whole family."
@@ -362,7 +373,7 @@
       "imageAlt": "The reception lobby at Al Yarmouk International Hotel",
       "paragraphs": [
         "Located in Baghdad’s business district, Al Yarmouk International Hotel offers a five-star hospitality experience that brings together contemporary comfort and the warmth of Iraqi tradition.",
-        "The hotel features 127 rooms and suites across seven accommodation categories, complemented by a diverse collection of restaurants serving Middle Eastern, Italian, Asian and American cuisines.",
+        "The hotel features 127 rooms and suites across eight accommodation categories, complemented by a diverse collection of restaurants serving Middle Eastern, Italian, Asian and American cuisines.",
         "Beyond accommodation, guests can enjoy indoor and outdoor swimming pools, wellness facilities, a fully equipped gym and inviting recreational spaces. The hotel's meeting and event venues accommodate gatherings ranging from 15 to 1,500 attendees."
       ]
     },

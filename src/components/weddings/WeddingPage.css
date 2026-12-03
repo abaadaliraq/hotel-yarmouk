@@ -310,19 +310,19 @@
   text-align: center;
 }
 
-.meeting-venues {
+.event-venues {
   inline-size: min(calc(100% - 2rem), 960px);
   margin: 0 auto clamp(3rem, 7vw, 5rem);
 }
 
-.meeting-venues > h2 {
+.event-venues > h2 {
   margin-block-end: 0.85rem;
   color: var(--dark-gold);
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 400;
 }
 
-.meeting-venues li {
+.event-venues li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
   align-items: center;
@@ -331,19 +331,21 @@
   border-block-start: 1px solid var(--light-rule);
 }
 
-.meeting-venues li:last-child {
+.event-venues li:last-child {
   border-block-end: 1px solid var(--light-rule);
 }
 
-.meeting-venues h3 { font-size: 1.25rem; font-weight: 500; }
-.meeting-venues dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1rem; }
-.meeting-venues dt { display: flex; align-items: center; gap: 0.4rem; color: var(--wedding-text); }
-.meeting-venues dt svg { flex: none; color: var(--dark-gold); }
-.meeting-venues dd { margin-inline-start: 1.6rem; }
+.event-venues h3 { font-size: 1.25rem; font-weight: 500; }
+.event-venues li > div:only-child { grid-column: 1 / -1; }
+.event-venues li p { margin-block-start: 0.25rem; color: var(--wedding-text); }
+.event-venues dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1rem; }
+.event-venues dt { display: flex; align-items: center; gap: 0.4rem; color: var(--wedding-text); }
+.event-venues dt svg { flex: none; color: var(--dark-gold); }
+.event-venues dd { margin-inline-start: 1.6rem; }
 
 @media (max-width: 650px) {
   .event-gallery-pending { inline-size: 86vw; }
-  .meeting-venues li { grid-template-columns: minmax(0, 1fr); }
+  .event-venues li { grid-template-columns: minmax(0, 1fr); }
 }
 
 
